@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import ExpenseService from '../services/ExpenseService';
 import ExpensePieChart from './ExpensePieChart';
+// Delete expense feature updated
 
 const ListExpenseComponent = () => {
     const [expenses, setExpenses] = useState([]);
